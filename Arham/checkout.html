@@ -1,0 +1,111 @@
+<html><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Plus+Jakarta+Sans%3Awght%40400%3B500%3B700%3B800" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+</head>
+<body>
+<div class="relative flex size-full min-h-screen flex-col bg-[#fcf8f8] group/design-root overflow-x-hidden" style="--radio-dot-svg: url('data:image/svg+xml,%3csvg viewBox=%270 0 16 16%27 fill=%27rgb(233,41,50)%27 xmlns=%27http://www.w3.org/2000/svg%27%3e%3ccircle cx=%278%27 cy=%278%27 r=%273%27/%3e%3c/svg%3e'); --select-button-svg: url('data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2724px%27 height=%2724px%27 fill=%27rgb(153,77,81)%27 viewBox=%270 0 256 256%27%3e%3cpath d=%27M181.66,170.34a8,8,0,0,1,0,11.32l-48,48a8,8,0,0,1-11.32,0l-48-48a8,8,0,0,1,11.32-11.32L128,212.69l42.34-42.35A8,8,0,0,1,181.66,170.34Zm-96-84.68L128,43.31l42.34,42.35a8,8,0,0,0,11.32-11.32l-48-48a8,8,0,0,0-11.32,0l-48,48A8,8,0,0,0,85.66,85.66Z%27%3e%3c/path%3e%3c/svg%3e'); font-family: &quot;Plus Jakarta Sans&quot;, &quot;Noto Sans&quot;, sans-serif;">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#f3e7e8] px-10 py-3">
+<div class="flex items-center gap-4 text-[#e92933]">
+<div class="size-6">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-[#1b0e0e] text-xl font-bold leading-tight tracking-[-0.015em]">Fresh Cuts</h2>
+</div>
+<nav class="flex flex-1 justify-end gap-8 items-center">
+<div class="flex items-center gap-9">
+<a class="text-[#1b0e0e] text-sm font-medium leading-normal hover:text-[#e92933] transition-colors" href="#">Our Products</a>
+<a class="text-[#1b0e0e] text-sm font-medium leading-normal hover:text-[#e92933] transition-colors" href="#">Recipes</a>
+<a class="text-[#1b0e0e] text-sm font-medium leading-normal hover:text-[#e92933] transition-colors" href="#">About Us</a>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#f3e7e8] text-[#1b0e0e] text-sm font-bold leading-normal tracking-[0.015em] hover:bg-[#e92933] hover:text-white transition-colors">
+<span class="truncate">Cart (2)</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDd48lRX22WV-92Np4uyqZvklmqtPLIIzsLR7f9JUUB3uoAvDv9zLPT6Jo_YofRUvPlWHIG2RzIB6NXBCWDR-YFX_iDbwrkWesRjfLLmjcv_B4k6MCbkBqa5bgSefsc-FzbrRl-YVoLchlnYARImeqXCPkGkM9Exr9Ad_26HjKGU7D0_H10sXsJpWEBJiqNhs7ovawFJ_HJfNu40ckKBxLTI-L9SLaM_0dLFJFBI36ZiYBh-2RDPBLVXmPYqfr5jBnkmKD14llEwLk");'></div>
+</nav>
+</header>
+<main class="px-40 flex flex-1 justify-center py-10 bg-gray-50">
+<div class="layout-content-container flex flex-col w-full max-w-3xl py-8">
+<div class="flex flex-wrap justify-between items-center gap-3 p-4 mb-8">
+<h1 class="text-[#1b0e0e] tracking-tight text-4xl font-bold leading-tight">Checkout</h1>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-8 p-4">
+<section class="md:col-span-2">
+<h2 class="text-[#1b0e0e] text-xl font-bold leading-tight tracking-[-0.015em] mb-4">1. Pickup Time</h2>
+<div class="flex flex-col gap-4">
+<label class="flex flex-col">
+<span class="text-sm font-medium text-[#1b0e0e] mb-1">Select a Date &amp; Time</span>
+<select class="form-select flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#1b0e0e] focus:outline-0 focus:ring-2 focus:ring-[#e92933] border border-[#e7d0d1] bg-white focus:border-[#e92933] h-12 bg-[image:--select-button-svg] placeholder:text-[#994d51] px-3 py-2.5 text-base font-normal leading-normal">
+<option disabled="" selected="" value="">Choose a time slot</option>
+<option value="today-10-11">Today, 10:00 AM - 11:00 AM</option>
+<option value="today-11-12">Today, 11:00 AM - 12:00 PM</option>
+<option value="tomorrow-10-11">Tomorrow, 10:00 AM - 11:00 AM</option>
+</select>
+</label>
+</div>
+</section>
+<section class="md:col-span-2">
+<h2 class="text-[#1b0e0e] text-xl font-bold leading-tight tracking-[-0.015em] mb-4">2. Contact Information</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<label class="flex flex-col">
+<span class="text-sm font-medium text-[#1b0e0e] mb-1">Full Name</span>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#1b0e0e] focus:outline-0 focus:ring-2 focus:ring-[#e92933] border border-[#e7d0d1] bg-white focus:border-[#e92933] h-12 placeholder:text-[#994d51] px-3 py-2.5 text-base font-normal leading-normal" placeholder="Enter your full name" type="text"/>
+</label>
+<label class="flex flex-col">
+<span class="text-sm font-medium text-[#1b0e0e] mb-1">Email Address</span>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#1b0e0e] focus:outline-0 focus:ring-2 focus:ring-[#e92933] border border-[#e7d0d1] bg-white focus:border-[#e92933] h-12 placeholder:text-[#994d51] px-3 py-2.5 text-base font-normal leading-normal" placeholder="Enter your email" type="email"/>
+</label>
+<label class="flex flex-col sm:col-span-2">
+<span class="text-sm font-medium text-[#1b0e0e] mb-1">Phone Number</span>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#1b0e0e] focus:outline-0 focus:ring-2 focus:ring-[#e92933] border border-[#e7d0d1] bg-white focus:border-[#e92933] h-12 placeholder:text-[#994d51] px-3 py-2.5 text-base font-normal leading-normal" placeholder="Enter your phone number" type="tel"/>
+</label>
+</div>
+</section>
+<section>
+<h2 class="text-[#1b0e0e] text-xl font-bold leading-tight tracking-[-0.015em] mb-4">3. Delivery Method</h2>
+<div class="flex flex-col gap-3">
+<label class="flex items-center gap-4 rounded-lg border border-solid border-[#e7d0d1] p-4 cursor-pointer hover:border-[#e92933] transition-colors has-[:checked]:border-[#e92933] has-[:checked]:bg-[#fdf2f2]">
+<input checked="" class="h-5 w-5 border-2 border-[#e7d0d1] bg-transparent text-transparent checked:border-[#e92933] checked:bg-[image:--radio-dot-svg] focus:outline-none focus:ring-0 focus:ring-offset-0 checked:focus:border-[#e92933]" name="delivery_method" type="radio" value="pickup"/>
+<div class="flex grow flex-col">
+<p class="text-[#1b0e0e] text-sm font-medium leading-normal">Pickup</p>
+<p class="text-xs text-gray-500">Collect your order from our store.</p>
+</div>
+</label>
+</div>
+</section>
+<section>
+<h2 class="text-[#1b0e0e] text-xl font-bold leading-tight tracking-[-0.015em] mb-4">4. Payment Method</h2>
+<div class="flex flex-col gap-3">
+<label class="flex items-center gap-4 rounded-lg border border-solid border-[#e7d0d1] p-4 cursor-pointer hover:border-[#e92933] transition-colors has-[:checked]:border-[#e92933] has-[:checked]:bg-[#fdf2f2]">
+<input class="h-5 w-5 border-2 border-[#e7d0d1] bg-transparent text-transparent checked:border-[#e92933] checked:bg-[image:--radio-dot-svg] focus:outline-none focus:ring-0 focus:ring-offset-0 checked:focus:border-[#e92933]" name="payment_method" type="radio" value="cod"/>
+<div class="flex grow flex-col">
+<p class="text-[#1b0e0e] text-sm font-medium leading-normal">Pay on shop</p>
+</div>
+</label>
+</div>
+</section>
+</div>
+<div class="flex flex-col items-center px-4 py-6 mt-8 border-t border-[#e7d0d1]">
+    <label>
+<button class="flex min-w-[84px] w-full max-w-md cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-[#e92933] text-[#fcf8f8] text-base font-bold leading-normal tracking-[0.015em] hover:bg-[#c81e27] transition-colors">
+<span class="truncate">Order Now </span>
+</button>
+</label><br><br>
+<label>
+<button class="flex min-w-[84px] w-full max-w-md cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-[#e92933] text-[#fcf8f8] text-base font-bold leading-normal tracking-[0.015em] hover:bg-[#c81e27] transition-colors">
+<span class="truncate">Order throgh whatapp</span>
+</button>
+</label>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

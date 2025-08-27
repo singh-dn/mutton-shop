@@ -1,0 +1,192 @@
+<html><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Plus+Jakarta+Sans%3Awght%40400%3B500%3B600%3B700%3B800" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<title>Fresh Cuts - Inventory Management</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<style>
+      .material-icons {
+        font-family: 'Material Icons';
+        font-weight: normal;
+        font-style: normal;
+        font-size: 24px;display: inline-block;
+        line-height: 1;
+        text-transform: none;
+        letter-spacing: normal;
+        word-wrap: normal;
+        white-space: nowrap;
+        direction: ltr;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+        -moz-osx-font-smoothing: grayscale;
+        font-feature-settings: 'liga';
+      }
+    </style>
+</head>
+<body class="bg-[#fdf7f7]">
+<div class="relative flex size-full min-h-screen flex-col group/design-root overflow-x-hidden" style='font-family: "Plus Jakarta Sans", "Noto Sans", sans-serif;'>
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#f3e7e8] px-10 py-4 shadow-sm bg-white">
+<div class="flex items-center gap-3 text-[#e8262f]">
+<svg class="h-8 w-8" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z" fill="currentColor"></path>
+</svg>
+<h1 class="text-[#1b0e0f] text-xl font-bold leading-tight tracking-[-0.015em]">Fresh Cuts</h1>
+</div>
+<nav class="flex items-center gap-6 text-sm font-medium text-[#4a4a4a]">
+<a class="hover:text-[#e8262f] transition-colors" href="#">Shop</a>
+<a class="hover:text-[#e8262f] transition-colors" href="#">Recipes</a>
+<a class="hover:text-[#e8262f] transition-colors" href="#">Our Story</a>
+<a class="hover:text-[#e8262f] transition-colors" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-3">
+<button class="flex items-center justify-center rounded-full h-10 w-10 hover:bg-[#fdebeb] text-[#4a4a4a] hover:text-[#e8262f] transition-colors">
+<span class="material-icons text-2xl">search</span>
+</button>
+<button class="flex items-center justify-center rounded-full h-10 w-10 hover:bg-[#fdebeb] text-[#4a4a4a] hover:text-[#e8262f] transition-colors">
+<span class="material-icons text-2xl">shopping_cart</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-[#e8262f]" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBwJUxcOTC0bbvh6W_S92jduoUhoQCKrY8smxui002It-evwp5MVAi3G58uxOVfXQjirB1H8M1alU2EhcHOLWU1VoFUjqIwIdsHZPRyuO1lw4J64HWeYn-xSvk8JxZg84QL4QpO7D-y18Cznble_gdR87TTVn6RYlflzhZfG9YzzHGNyVEFntxsD3hnlsQRezggKUPUffLXS9PjxQFOweQdg4HjUtI5biem5eINX8BDQ7AbBZHX7PO-IOulbXio6mzvkMh-H0s6LBc");'></div>
+</div>
+</header>
+<main class="px-10 md:px-20 lg:px-40 flex flex-1 justify-center py-8 lg:py-12 bg-[#fdf7f7]">
+<div class="layout-content-container flex flex-col w-full max-w-5xl">
+<div class="mb-8">
+<h2 class="text-[#1b0e0f] text-3xl font-bold leading-tight tracking-tight">Inventory Management</h2>
+<p class="text-[#7f6567] text-base font-normal leading-relaxed mt-2">Manage your product stock levels and set up alerts for low stock.</p>
+</div>
+<div class="bg-white shadow-lg rounded-xl overflow-hidden border border-[#f3e7e8]">
+<div class="overflow-x-auto">
+<table class="w-full min-w-[800px]">
+<thead class="bg-[#f9f2f2] border-b border-[#f3e7e8]">
+<tr>
+<th class="px-6 py-4 text-left text-[#1b0e0f] text-xs font-semibold uppercase tracking-wider">Product</th>
+<th class="px-6 py-4 text-left text-[#1b0e0f] text-xs font-semibold uppercase tracking-wider">Current Stock (Units)</th>
+<th class="px-6 py-4 text-left text-[#1b0e0f] text-xs font-semibold uppercase tracking-wider">Adjust Stock</th>
+<th class="px-6 py-4 text-left text-[#1b0e0f] text-xs font-semibold uppercase tracking-wider">Low Stock Alert</th>
+<th class="px-6 py-4 text-left text-[#1b0e0f] text-xs font-semibold uppercase tracking-wider">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-[#f3e7e8]">
+<tr class="hover:bg-[#fdf7f7] transition-colors">
+<td class="px-6 py-4 whitespace-nowrap text-[#1b0e0f] text-sm font-medium">Lamb Chops</td>
+<td class="px-6 py-4 whitespace-nowrap text-[#4a4a4a] text-sm">150</td>
+<td class="px-6 py-4 whitespace-nowrap">
+<div class="flex items-center gap-2">
+<input class="w-20 rounded-md border-[#e7d0d1] focus:border-[#e8262f] focus:ring-[#e8262f] focus:ring-opacity-50 text-sm" type="number" value="150"/>
+</div>
+</td>
+<td class="px-6 py-4 whitespace-nowrap">
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-[#f7b2b5] rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-[#e8262f]"></div>
+</label>
+</td>
+<td class="px-6 py-4 whitespace-nowrap">
+<button class="text-[#e8262f] hover:text-[#c01f28] text-sm font-semibold flex items-center gap-1">
+<span class="material-icons text-lg">save</span> Save
+                        </button>
+</td>
+</tr>
+<tr class="hover:bg-[#fdf7f7] transition-colors">
+<td class="px-6 py-4 whitespace-nowrap text-[#1b0e0f] text-sm font-medium">Ground Lamb</td>
+<td class="px-6 py-4 whitespace-nowrap text-[#4a4a4a] text-sm">200</td>
+<td class="px-6 py-4 whitespace-nowrap">
+<div class="flex items-center gap-2">
+<input class="w-20 rounded-md border-[#e7d0d1] focus:border-[#e8262f] focus:ring-[#e8262f] focus:ring-opacity-50 text-sm" type="number" value="200"/>
+</div>
+</td>
+<td class="px-6 py-4 whitespace-nowrap">
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-[#f7b2b5] rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-[#e8262f]"></div>
+</label>
+</td>
+<td class="px-6 py-4 whitespace-nowrap">
+<button class="text-[#e8262f] hover:text-[#c01f28] text-sm font-semibold flex items-center gap-1">
+<span class="material-icons text-lg">save</span> Save
+                        </button>
+</td>
+</tr>
+<tr class="hover:bg-[#fdf7f7] transition-colors">
+<td class="px-6 py-4 whitespace-nowrap text-[#1b0e0f] text-sm font-medium">Lamb Leg</td>
+<td class="px-6 py-4 whitespace-nowrap text-[#4a4a4a] text-sm">100</td>
+<td class="px-6 py-4 whitespace-nowrap">
+<div class="flex items-center gap-2">
+<input class="w-20 rounded-md border-[#e7d0d1] focus:border-[#e8262f] focus:ring-[#e8262f] focus:ring-opacity-50 text-sm" type="number" value="100"/>
+</div>
+</td>
+<td class="px-6 py-4 whitespace-nowrap">
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-[#f7b2b5] rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-[#e8262f]"></div>
+</label>
+</td>
+<td class="px-6 py-4 whitespace-nowrap">
+<button class="text-[#e8262f] hover:text-[#c01f28] text-sm font-semibold flex items-center gap-1">
+<span class="material-icons text-lg">save</span> Save
+                        </button>
+</td>
+</tr>
+<tr class="hover:bg-[#fdf7f7] transition-colors">
+<td class="px-6 py-4 whitespace-nowrap text-[#1b0e0f] text-sm font-medium">Lamb Shoulder</td>
+<td class="px-6 py-4 whitespace-nowrap text-[#4a4a4a] text-sm">120</td>
+<td class="px-6 py-4 whitespace-nowrap">
+<div class="flex items-center gap-2">
+<input class="w-20 rounded-md border-[#e7d0d1] focus:border-[#e8262f] focus:ring-[#e8262f] focus:ring-opacity-50 text-sm" type="number" value="120"/>
+</div>
+</td>
+<td class="px-6 py-4 whitespace-nowrap">
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-[#f7b2b5] rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-[#e8262f]"></div>
+</label>
+</td>
+<td class="px-6 py-4 whitespace-nowrap">
+<button class="text-[#e8262f] hover:text-[#c01f28] text-sm font-semibold flex items-center gap-1">
+<span class="material-icons text-lg">save</span> Save
+                        </button>
+</td>
+</tr>
+<tr class="hover:bg-[#fdf7f7] transition-colors">
+<td class="px-6 py-4 whitespace-nowrap text-[#1b0e0f] text-sm font-medium">Lamb Ribs</td>
+<td class="px-6 py-4 whitespace-nowrap text-[#4a4a4a] text-sm">80</td>
+<td class="px-6 py-4 whitespace-nowrap">
+<div class="flex items-center gap-2">
+<input class="w-20 rounded-md border-[#e7d0d1] focus:border-[#e8262f] focus:ring-[#e8262f] focus:ring-opacity-50 text-sm" type="number" value="80"/>
+</div>
+</td>
+<td class="px-6 py-4 whitespace-nowrap">
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-[#f7b2b5] rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-[#e8262f]"></div>
+</label>
+</td>
+<td class="px-6 py-4 whitespace-nowrap">
+<button class="text-[#e8262f] hover:text-[#c01f28] text-sm font-semibold flex items-center gap-1">
+<span class="material-icons text-lg">save</span> Save
+                        </button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="mt-8 flex justify-end">
+<button class="flex items-center justify-center gap-2 rounded-md bg-[#e8262f] px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-[#c01f28] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#e8262f]">
+<span class="material-icons text-xl">add_circle_outline</span>
+                Add New Product
+              </button>
+</div>
+</div>
+</main>
+<footer class="bg-[#1b0e0f] text-white py-10 px-10 md:px-20 lg:px-40 text-center">
+<p class="text-sm text-[#f3e7e8]">© 2024 Fresh Cuts. All rights reserved.</p>
+<p class="text-xs text-[#974e52] mt-1">Your trusted source for quality mutton.</p>
+</footer>
+</div>
+</div>
+
+</body></html>
