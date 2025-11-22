@@ -12,7 +12,7 @@ RUN a2enmod rewrite
 WORKDIR /var/www/html
 
 
-COPY Meat/Arham/ /var/www/html/
+COPY Arham/ /var/www/html/
 
 # Fix permissions
 RUN chown -R www-data:www-data /var/www/html \
