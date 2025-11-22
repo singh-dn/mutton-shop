@@ -1,0 +1,37 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mutton-shop
+  labels:
+    app: mutton-shop
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: mutton-shop
+  template:
+    metadata:
+      labels:
+        app: mutton-shop
+    spec:
+      containers:
+        - name: mutton-shop
+          image: mutton-shop-app:latest
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 80
+
+     
+          readinessProbe:
+            httpGet:
+              path: /index.php
+              port: 80
+            initialDelaySeconds: 5
+            periodSeconds: 10
+
+          livenessProbe:
+            httpGet:
+              path: /index.php
+              port: 80
+            initialDelaySeconds: 15
+            periodSeconds: 20

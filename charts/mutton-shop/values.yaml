@@ -1,0 +1,16 @@
+replicaCount: 2
+
+image:
+  repository: singhdn/mutton-shop
+  tag: "latest"
+  pullPolicy: Always
+
+service:
+  type: NodePort
+  port: 80
+  nodePort: 32080
+
+ingress:
+  enabled: false
+  className: "nginx"
+  host: "mutton.local"

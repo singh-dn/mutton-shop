@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: mutton-shop-service
+spec:
+  type: {{ .Values.service.type }}
+  selector:
+    app: mutton-shop
+  ports:
+    - port: {{ .Values.service.port }}
+      targetPort: 80
+      nodePort: {{ .Values.service.nodePort }}

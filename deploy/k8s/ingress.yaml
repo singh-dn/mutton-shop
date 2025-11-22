@@ -1,0 +1,16 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: mutton-shop-ingress
+spec:
+  rules:
+    - host: muttonshop.local
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: mutton-shop-service
+                port:
+                  number: 80
