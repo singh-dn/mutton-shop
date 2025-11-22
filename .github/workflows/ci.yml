@@ -11,7 +11,8 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-    - name: Checkout repo
+
+    - name: Checkout repository
       uses: actions/checkout@v3
 
     - name: Set up Docker Buildx
@@ -26,8 +27,8 @@ jobs:
     - name: Build and Push Docker Image
       uses: docker/build-push-action@v5
       with:
-        context: ./docker
-        file: ./docker/Dockerfile
+        context: .                                # BUILD FULL REPO
+        file: ./docker/Dockerfile                 # CORRECT DOCKERFILE PATH
         push: true
         tags: ${{ secrets.DOCKERHUB_USERNAME }}/mutton-shop:latest
 
